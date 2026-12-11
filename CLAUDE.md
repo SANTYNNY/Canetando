@@ -6,7 +6,7 @@
 - **Procure o material no acervo** (`cerebro-futebol/6-acervo/`, índice `acervo.json`, miniaturas em `folhas/`) antes de pedir ao usuário.
 - Vídeo novo: `python3 cerebro-futebol/7-motor/novo_projeto.py <nome>` (motor em `cerebro-futebol/7-motor/`).
 - **Depois de cada vídeo ou capa, guarde tudo no acervo**:
-  - o quê: fotos, PNGs, escudos, logos, trechos de vídeo usados, capas, roteiro e narração;
+  - o quê: fotos, PNGs, escudos, logos, objetos, capas, roteiro e narração (vídeos não: cada vídeo fala de um assunto);
   - como: `python3 cerebro-futebol/7-motor/ferramentas/guardar.py`;
   - registre o que foi aprovado ou reprovado em `ESTILO-CANETANDO.md`.
 
@@ -18,4 +18,4 @@ Montada a partir dos vídeos de referência de edição de futebol (lances, tát
 ## Regras fixas
 - Nunca remova, corte ou tape marca d'água de outro canal.
 - Não invente fatos nem citações. Use "segundo a imprensa..." no que não está confirmado.
-- Vídeos de fonte inteiros e renders finais grandes não vão para o git (limite de 100 MB por arquivo). O vídeo final fica nas Releases do repositório.
+- Vídeos não vão para o git (fontes, trechos, render final): cada vídeo fala de um assunto. Só a animação de inscreva-se fica no acervo.

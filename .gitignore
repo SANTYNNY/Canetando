@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
-videos-futebol/*/fontes/
+*.mp4
+*.mov
+*.webm
+*.mkv
+!cerebro-futebol/6-acervo/animacoes/*.mp4
