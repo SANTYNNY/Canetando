@@ -1,7 +1,5 @@
 __pycache__/
 *.pyc
-*.mp4
-*.mov
-*.webm
-*.mkv
-!cerebro-futebol/6-acervo/animacoes/*.mp4
+# videos de ilustracao (lances, entrevistas de outros canais) nao se guardam
+videos-futebol/*/fontes/
+saida/haaland_gaiola_de_ouro_COMPLETO.mp4
