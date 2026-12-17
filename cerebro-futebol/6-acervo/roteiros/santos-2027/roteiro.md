@@ -166,7 +166,7 @@ Para a capa (agente Banner): emoção de "ameaça". Neymar encarando a câmera, 
 - Contratos até dez/2026: Neymar, Coutinho, Arthur e Cebolinha. Gabigol foi artilheiro do Santos em 2026 e está emprestado pelo Cruzeiro.
 - Orçamento 2027: receita de R$ 622 mi e déficit de R$ 193 mi.
 - Transfer bans: 4 ou 5 punições (a contagem varia conforme a data), cerca de R$ 15 mi.
-- Nenhum reforço confirmado; sondagens por Danilo, Alex Telles, Weverton, Lucas Ronier e Tiago Coser.
+- Nenhum reforço confirmado. Mercado (dez/2026): Danilo (Botafogo) em conversa, com abatimento da dívida de John e Jair + jogadores, mas prefere o Palmeiras; Ganso sem contrato com o Fluminense em 31/12 e Neymar defendeu a volta; Emerson Palmieri (Olympique de Marselha, contrato até jun/2027) em conversa; Rodrygo (Real Madrid) tratado como especulação. Fontes: Gazeta Esportiva, Lance!, Terra, Bolavip, Diário do Comércio, CNN Brasil.
 - Eleição em 12/12/2026: Marcelo Teixeira, Maurício Maruca e Ivan Ludovice.
 - Reapresentação em 28/12; estreia no Paulista em 10/01.
 
@@ -196,3 +196,9 @@ Para a capa (agente Banner): emoção de "ameaça". Neymar encarando a câmera, 
 - [Gazeta Esportiva: oito jogadores em fim de contrato](https://www.gazetaesportiva.com/times/santos/santos-oito-jogadores-fim-contrato-2026-cenario-2027/)
 - [Midiamax: Gabigol vira, estreia de Coutinho](https://midiamax.com.br/esportes/2026/gabigol-vira-santos-estreia-coutinho-roteiro-antigo-sao-paulo-brasileirao/)
 - [Terra: quarteto Neymar, Coutinho, Gabigol e Cebolinha](https://www.terra.com.br/esportes/santos/escalacao-do-santos-tera-quarteto-com-neymar-coutinho-gabigol-e-cebolinha,1b4ca2519c33c38ace6a22f19532ffadofkvf5f2.html)
+
+## Versão que foi ao ar (narração gravada sem regravar)
+- A narração foi gravada a partir da versão anterior do roteiro e não foi regravada. Ajustes feitos na edição:
+  - Coutinho: cortado "e já deu o passe para o gol da virada" (o passe foi do Cebolinha; o Coutinho começou a jogada). Na tela: "COMEÇOU A JOGADA DA VIRADA".
+  - Eleição: cortado "Hoje,"; a narração diz "escolhe" e "tenta a reeleição", e a tela mostra o resultado (Teixeira reeleito, mais de 6 mil votos, até 2029).
+  - Reforços: a narração cita Danilo, Alex Telles, Weverton e dois jovens do Coritiba; a tela acrescenta Ganso, Emerson Palmieri e Rodrygo (improvável), pedido do usuário.
